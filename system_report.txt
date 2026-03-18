@@ -1,0 +1,9 @@
+
+SYSTEM REPORT
+=============
+OS: Windows
+OS Version: 10.0.22621
+Machine: AMD64
+Processor: Intel64 Family 6 Model 140 Stepping 1, GenuineIntel
+Hostname: ASHISH
+Python Version: 3.12.4
